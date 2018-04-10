@@ -2,11 +2,11 @@
 
 # Base function
 `getwd()`  - pwd  
-`setwd()`  - set your working directory.   
-`library("package name")`  - import the R package you want to use.   
-`head()`  - show the first few rows of your data.   
-`colnames()`  - extract column names.    
-`rownames()`  - extract row names.    
+`setwd("dir")`  - set your working directory.   
+`library("package name")`  - import the package you want to use.   
+`head(df)`  - show the first few rows of your data.   
+`colnames(df)`  - extract column names.    
+`rownames(df)`  - extract row names.    
 
 ## Import/Output data
 `read.table("file name", header = True)`  - read files into a dataframe.   

@@ -12,7 +12,7 @@
 `read.table("file name", header = True)`  - read files into a dataframe.   
 `write.table(df, "file name")`  - write your data into a table. 
 
-# Data frame manipulation (use built-in data `mtcars` as an example)
+## Data frame manipulation (use built-in data `mtcars` as an example)
 `head(mtcars)`: get the first few rows of mtcars
 `mtcars[1:4, ]`: get rows from 1 to 4 and all columns.
 `mtcars[, 2:6]`: get all rows and columns from 2 to 6.

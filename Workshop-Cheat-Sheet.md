@@ -3,7 +3,7 @@
 # Base function
 `getwd()`  - pwd  
 `setwd()`  - set your working directory.   
-`library("package name")`  - import the P package you want to use.   
+`library("package name")`  - import the R package you want to use.   
 `head()`  - show the first few rows of your data.   
 `colnames()`  - extract column names.    
 `rownames()`  - extract row names.    

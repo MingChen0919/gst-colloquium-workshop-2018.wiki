@@ -6,7 +6,7 @@
 `library("package name")`  - import the P package you want to use.   
 `head()`  - show the first few rows of your data.   
 `colnames()`  - extract column names.    
-`row.names()`  - extract row names.    
+`rownames()`  - extract row names.    
 
 ## Import/Output data
 `read.table("file name", header = True)`  - read files into a dataframe.   
